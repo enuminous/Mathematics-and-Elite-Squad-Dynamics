@@ -37,7 +37,11 @@ This journal publishes exact derivations next to spectacular editorial insolence
 
 **Read online:** [index.html](index.html) (also suitable for GitHub Pages).
 
-**Latest dispatch · November 24, 2026** · [Dispatch 24 · Can It Run Without Jensen?](articles/24-can-it-run-without-jensen-2026-11-24.md) A gamer can turn on the frame counter. What can a shareholder turn on to find out why the board changed its mind?
+**Latest dispatch · November 30, 2026** · [Dispatch 25 · Many New Machines on Ix](articles/25-many-new-machines-on-ix-2026-11-30.md) — The Imperium confronts an unacceptable degree of mathematical accountability. **Fictional science-fiction satire; the fourteen-theorem ORION-002 verification is sourced separately.**
+
+**Literary special · November 28, 2026** · [The Mushroom's Guide to Taking Mushrooms](2026-11-28-The-Mushrooms-Guide-to-Taking-Mushrooms.md) — Fictional philosophical satire, not practical consumption guidance.
+
+**Previous dispatch · November 24, 2026** · [Dispatch 24 · Can It Run Without Jensen?](articles/24-can-it-run-without-jensen-2026-11-24.md) A gamer can turn on the frame counter. What can a shareholder turn on to find out why the board changed its mind?
 
 **前一期 · 2026年11月23日：** [第二十三期《正名》](articles/23-zhengming-2026-11-23.md)。**文言諷刺詩，情節虛構。**
 
@@ -80,9 +84,17 @@ This journal publishes exact derivations next to spectacular editorial insolence
 18. **DISPATCH 19 — [The Waiting Room of Maximum Efficiency](articles/19-the-waiting-room-of-maximum-efficiency-2026-11-18.md)** — November 18, 2026. Utilization rises from 90 to 99 percent; mean time in the toy queue rises from one hour to ten. **Fictional satire with an explicit mathematical note and a primary teaching source.**
 19. **DISPATCH 20 — [Nothing Happened. See Release Notes.](articles/20-nothing-happened-release-notes-2026-11-19.md)** — November 19, 2026. A baseline with the right to win, a bottle of unopened champagne, and a fictional changelog for a versioned null result. **Scientific satire; no new finding is reported.**
 
+20. **DISPATCH 21 — [A Modest Proposal for the Improvement of American Civilization Through Grand Theft Auto VI](articles/21-a-modest-proposal-grand-theft-auto-vi-2026-11-19.md)** — November 19, 2026. Consumer rebellion, Florida, CrimeGPT, and the heroic infrastructure required to download imaginary criminality. **Launch premises sourced; invented material explicitly satire.**
+
 21. **DISPATCH 22 — [Dispatch 22: Fear and Loathing in the Brady Briefing Room](articles/22-fear-and-loathing-brady-briefing-room-stephen-miller-2026-11-21.md)** — November 21, 2026. Presidential superlatives meet CPI arithmetic, reactor definitions, and questions from the press room. **Verified quotations and cited data separated from satire; incomplete checks labeled.**
 
-20. **DISPATCH 21 — [A Modest Proposal for the Improvement of American Civilization Through Grand Theft Auto VI](articles/21-a-modest-proposal-grand-theft-auto-vi-2026-11-19.md)** — November 19, 2026. Consumer rebellion, Florida, CrimeGPT, and the heroic infrastructure required to download imaginary criminality. **Launch premises sourced; invented material explicitly satire.**
+22. **DISPATCH 23 — [《正名》](articles/23-zhengming-2026-11-23.md)** — November 23, 2026. Literary satire in classical Chinese; fictional scenario.
+
+23. **DISPATCH 24 — [Can It Run Without Jensen?](articles/24-can-it-run-without-jensen-2026-11-24.md)** — November 24, 2026. Satirical opinion on corporate governance and evidentiary accountability.
+
+24. **LITERARY SPECIAL — [The Mushroom's Guide to Taking Mushrooms](2026-11-28-The-Mushrooms-Guide-to-Taking-Mushrooms.md)** — November 28, 2026. Fictional philosophical satire, not practical consumption guidance.
+
+25. **DISPATCH 25 — [Many New Machines on Ix](articles/25-many-new-machines-on-ix-2026-11-30.md)** — November 30, 2026. The Guild confronts reproducible proofs, the Zoo eats a prospectus, and Orion passes Lean. **Fictional Dune-inspired satire; the bounded verification premise is linked to the primary record.**
 
 ### Editorial standard
 Every article separates **proven statements inside explicit toy models**, **testable hypotheses**, and **satire**. A rigorous proof of a toy model does not verify its political metaphor. EFMW and the Zoo are subjects of investigation, not axioms exempt from scrutiny.
