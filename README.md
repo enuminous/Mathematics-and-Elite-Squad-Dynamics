@@ -37,7 +37,9 @@ This journal publishes exact derivations next to spectacular editorial insolence
 
 **Read online:** [index.html](index.html) (also suitable for GitHub Pages).
 
-**Latest dispatch · November 30, 2026** · [Dispatch 25 · Many New Machines on Ix](articles/25-many-new-machines-on-ix-2026-11-30.md) — The Imperium confronts an unacceptable degree of mathematical accountability. **Fictional science-fiction satire; the fourteen-theorem ORION-002 verification is sourced separately.**
+**Latest dispatch · December 9, 2026** · [Dispatch 26 · The Problem of Evil Has Been Solved in Lean, Pending Kernel Review](articles/26-problem-of-evil-lean-50-trillion-lines-2026-12-09.md) — Riley Goodside’s joke becomes a formal-methods theodicy satire. **Goodside credited; no actual proof or Lean artifact is asserted to exist.**
+
+**Previous dispatch · November 30, 2026** · [Dispatch 25 · Many New Machines on Ix](articles/25-many-new-machines-on-ix-2026-11-30.md) — The Imperium confronts an unacceptable degree of mathematical accountability. **Fictional science-fiction satire; the fourteen-theorem ORION-002 verification is sourced separately.**
 
 **Literary special · November 28, 2026** · [The Mushroom's Guide to Taking Mushrooms](2026-11-28-The-Mushrooms-Guide-to-Taking-Mushrooms.md) — Fictional philosophical satire, not practical consumption guidance.
 
@@ -118,3 +120,5 @@ These authors are invoked as intellectual company, **not** as purported endorser
 ### License
 Original prose copyright © 2026 Matthew Chenoweth Wright, except where applicable law says otherwise. No license is implied absent a separately added LICENSE file.
 
+
+26. **DISPATCH 26 — [The Problem of Evil Has Been Solved in Lean, Pending Kernel Review](articles/26-problem-of-evil-lean-50-trillion-lines-2026-12-09.md)** — December 9, 2026. Riley Goodside’s joke about a fifty-trillion-line Lean proof becomes an audit of axioms, consistency, reproducibility, and the limits of formal consolation. **Satire; Goodside credited; no actual proof or Lean artifact is asserted to exist.**
