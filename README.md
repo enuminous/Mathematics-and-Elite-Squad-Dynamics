@@ -37,7 +37,9 @@ This journal publishes exact derivations next to spectacular editorial insolence
 
 **Read online:** [index.html](index.html) (also suitable for GitHub Pages).
 
-**Latest dispatch · December 9, 2026** · [Dispatch 26 · The Problem of Evil Has Been Solved in Lean, Pending Kernel Review](articles/26-problem-of-evil-lean-50-trillion-lines-2026-12-09.md) — Riley Goodside’s joke becomes a formal-methods theodicy satire. **Goodside credited; no actual proof or Lean artifact is asserted to exist.**
+**Latest dispatch · December 10, 2026** · [Dispatch 27 · The Kushner Uncertainty Principle: A Study in the Conservation of Accountability](articles/27-kushner-uncertainty-principle-2026-12-10.md) — Political satire on the overlap of diplomacy, private capital, and congressional oversight. **The purported hot-mic quotation is unverified; allegations are attributed and no finding of wrongdoing is asserted.**
+
+**Previous dispatch · December 9, 2026** · [Dispatch 26 · The Problem of Evil Has Been Solved in Lean, Pending Kernel Review](articles/26-problem-of-evil-lean-50-trillion-lines-2026-12-09.md) — Riley Goodside’s joke becomes a formal-methods theodicy satire. **Goodside credited; no actual proof or Lean artifact is asserted to exist.**
 
 **Previous dispatch · November 30, 2026** · [Dispatch 25 · Many New Machines on Ix](articles/25-many-new-machines-on-ix-2026-11-30.md) — The Imperium confronts an unacceptable degree of mathematical accountability. **Fictional science-fiction satire; the fourteen-theorem ORION-002 verification is sourced separately.**
 
@@ -122,3 +124,5 @@ Original prose copyright © 2026 Matthew Chenoweth Wright, except where applicab
 
 
 26. **DISPATCH 26 — [The Problem of Evil Has Been Solved in Lean, Pending Kernel Review](articles/26-problem-of-evil-lean-50-trillion-lines-2026-12-09.md)** — December 9, 2026. Riley Goodside’s joke about a fifty-trillion-line Lean proof becomes an audit of axioms, consistency, reproducibility, and the limits of formal consolation. **Satire; Goodside credited; no actual proof or Lean artifact is asserted to exist.**
+
+27. **DISPATCH 27 — [The Kushner Uncertainty Principle: A Study in the Conservation of Accountability](articles/27-kushner-uncertainty-principle-2026-12-10.md)** — December 10, 2026. Political satire on the overlap of diplomacy, private capital, and congressional oversight. **The alleged hot-mic quotation is unverified; allegations are attributed; no finding of wrongdoing is asserted.**
