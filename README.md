@@ -37,7 +37,9 @@ This journal publishes exact derivations next to spectacular editorial insolence
 
 **Read online:** [index.html](index.html) (also suitable for GitHub Pages).
 
-**Latest dispatch · December 10, 2026** · [Dispatch 27 · The Kushner Uncertainty Principle: A Study in the Conservation of Accountability](articles/27-kushner-uncertainty-principle-2026-12-10.md) — Political satire on the overlap of diplomacy, private capital, and congressional oversight. **The purported hot-mic quotation is unverified; allegations are attributed and no finding of wrongdoing is asserted.**
+**Latest dispatch · December 11, 2026** · [Dispatch 28 · The Voynich Manuscript: A Medieval Joke With a Seven-Hundred-Year Runtime](articles/28-voynich-medieval-joke-2026-12-11.md) — What if the Voynich Manuscript is a committed medieval prank? A falsification-first examination of joke, fraud, mystification, and text-generation hypotheses. **Research satire; the manuscript remains undeciphered, and comic intent is not established.**
+
+**Previous dispatch · December 10, 2026** · [Dispatch 27 · The Kushner Uncertainty Principle: A Study in the Conservation of Accountability](articles/27-kushner-uncertainty-principle-2026-12-10.md) — Political satire on the overlap of diplomacy, private capital, and congressional oversight. **The purported hot-mic quotation is unverified; allegations are attributed and no finding of wrongdoing is asserted.**
 
 **Previous dispatch · December 9, 2026** · [Dispatch 26 · The Problem of Evil Has Been Solved in Lean, Pending Kernel Review](articles/26-problem-of-evil-lean-50-trillion-lines-2026-12-09.md) — Riley Goodside’s joke becomes a formal-methods theodicy satire. **Goodside credited; no actual proof or Lean artifact is asserted to exist.**
 
@@ -126,3 +128,5 @@ Original prose copyright © 2026 Matthew Chenoweth Wright, except where applicab
 26. **DISPATCH 26 — [The Problem of Evil Has Been Solved in Lean, Pending Kernel Review](articles/26-problem-of-evil-lean-50-trillion-lines-2026-12-09.md)** — December 9, 2026. Riley Goodside’s joke about a fifty-trillion-line Lean proof becomes an audit of axioms, consistency, reproducibility, and the limits of formal consolation. **Satire; Goodside credited; no actual proof or Lean artifact is asserted to exist.**
 
 27. **DISPATCH 27 — [The Kushner Uncertainty Principle: A Study in the Conservation of Accountability](articles/27-kushner-uncertainty-principle-2026-12-10.md)** — December 10, 2026. Political satire on the overlap of diplomacy, private capital, and congressional oversight. **The alleged hot-mic quotation is unverified; allegations are attributed; no finding of wrongdoing is asserted.**
+
+28. **DISPATCH 28 — [The Voynich Manuscript: A Medieval Joke With a Seven-Hundred-Year Runtime](articles/28-voynich-medieval-joke-2026-12-11.md)** — December 11, 2026. A medieval manuscript, a possible table-and-grille generator, and seven centuries of unpaid audience participation. **Research satire; joke intent unproven, manuscript undeciphered.**
