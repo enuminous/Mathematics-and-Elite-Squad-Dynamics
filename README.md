@@ -37,7 +37,9 @@ This journal publishes exact derivations next to spectacular editorial insolence
 
 **Read online:** [index.html](index.html) (also suitable for GitHub Pages).
 
-**Latest dispatch · December 11, 2026** · [Dispatch 28 · The Voynich Manuscript: A Medieval Joke With a Seven-Hundred-Year Runtime](articles/28-voynich-medieval-joke-2026-12-11.md) — What if the Voynich Manuscript is a committed medieval prank? A falsification-first examination of joke, fraud, mystification, and text-generation hypotheses. **Research satire; the manuscript remains undeciphered, and comic intent is not established.**
+**Latest dispatch · December 18, 2026** · [Dispatch 29 · The Zeta Number That Changed Sign](articles/29-the-zeta-number-that-changed-sign-2026-12-18.md) — A black-hole calculation produces two incompatible numbers. The discrepancy is reproducible in the printed continuation formula; its source and physical consequences remain unresolved. **Preliminary technical journalism; not a final correction.**
+
+**Previous dispatch · December 11, 2026** · [Dispatch 28 · The Voynich Manuscript: A Medieval Joke With a Seven-Hundred-Year Runtime](articles/28-voynich-medieval-joke-2026-12-11.md) — What if the Voynich Manuscript is a committed medieval prank? A falsification-first examination of joke, fraud, mystification, and text-generation hypotheses. **Research satire; the manuscript remains undeciphered, and comic intent is not established.**
 
 **Previous dispatch · December 10, 2026** · [Dispatch 27 · The Kushner Uncertainty Principle: A Study in the Conservation of Accountability](articles/27-kushner-uncertainty-principle-2026-12-10.md) — Political satire on the overlap of diplomacy, private capital, and congressional oversight. **The purported hot-mic quotation is unverified; allegations are attributed and no finding of wrongdoing is asserted.**
 
@@ -60,6 +62,7 @@ This journal publishes exact derivations next to spectacular editorial insolence
 **Earlier dispatch — November 18, 2026:** [Dispatch 19: The Waiting Room of Maximum Efficiency](articles/19-the-waiting-room-of-maximum-efficiency-2026-11-18.md). A green dashboard, a constitutional waiting room, and a second window devoted to explaining the delay. **Fictional institutional satire; M/M/1 queueing results are stated under explicit assumptions, not presented as observations of an actual office.**
 
 ### Volume I: The Ministry of Bad Ideas
+26. [The Zeta Number That Changed Sign](articles/29-the-zeta-number-that-changed-sign-2026-12-18.md) — A reproducibility mystery in a black-hole quantum calculation. **The discrepancy is preliminary; attribution and physical implications remain unresolved.**
 1. [The Buzzard Threshold: On the Numerical Superiority of Idiots](articles/01-buzzard-threshold.md)
 2. [The Residual Republic: A Constitution for Error-Correcting Scoundrels](articles/02-residual-republic.md)
 3. [The Laplacian Coup: How Neighbors Overthrow the Central Committee](articles/03-laplacian-coup.md)
