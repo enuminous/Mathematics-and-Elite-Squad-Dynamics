@@ -37,7 +37,9 @@ This journal publishes exact derivations next to spectacular editorial insolence
 
 **Read online:** [index.html](index.html) (also suitable for GitHub Pages).
 
-**Latest dispatch · December 18, 2026** · [Dispatch 29 · The Zeta Number That Changed Sign](articles/29-the-zeta-number-that-changed-sign-2026-12-18.md) — A black-hole calculation produces two incompatible numbers. The discrepancy is reproducible in the printed continuation formula; its source and physical consequences remain unresolved. **Preliminary technical journalism; not a final correction.**
+**Latest dispatch · December 24, 2026** · [Dispatch 30 · The Maya Knew What Time It Was](articles/30-maya-long-count-conspiracy-2112-2026-12-24.md) — A 2112 temporal-affairs bureau investigates the Long Count, Venus, and the alleged 2012 apocalypse. **Historical mathematics and scientific satire; the fictional conspiracy is labeled, and the proposed connection to coherence is a research question.**
+
+**Previous dispatch · December 18, 2026** · [Dispatch 29 · The Zeta Number That Changed Sign](articles/29-the-zeta-number-that-changed-sign-2026-12-18.md) — A black-hole calculation produces two incompatible numbers. The discrepancy is reproducible in the printed continuation formula; its source and physical consequences remain unresolved. **Preliminary technical journalism; not a final correction.**
 
 **Previous dispatch · December 11, 2026** · [Dispatch 28 · The Voynich Manuscript: A Medieval Joke With a Seven-Hundred-Year Runtime](articles/28-voynich-medieval-joke-2026-12-11.md) — What if the Voynich Manuscript is a committed medieval prank? A falsification-first examination of joke, fraud, mystification, and text-generation hypotheses. **Research satire; the manuscript remains undeciphered, and comic intent is not established.**
 
