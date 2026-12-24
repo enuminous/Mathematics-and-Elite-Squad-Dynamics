@@ -64,6 +64,8 @@ This journal publishes exact derivations next to spectacular editorial insolence
 **Earlier dispatch — November 18, 2026:** [Dispatch 19: The Waiting Room of Maximum Efficiency](articles/19-the-waiting-room-of-maximum-efficiency-2026-11-18.md). A green dashboard, a constitutional waiting room, and a second window devoted to explaining the delay. **Fictional institutional satire; M/M/1 queueing results are stated under explicit assumptions, not presented as observations of an actual office.**
 
 ### Volume I: The Ministry of Bad Ideas
+
+**30. [The Maya Knew What Time It Was](articles/30-maya-long-count-conspiracy-2112-2026-12-24.md)** — December 24, 2026. A 2112 temporal-affairs bureau investigates the Long Count, Venus, and the alleged 2012 apocalypse. **Historical mathematics and scientific satire; the fictional conspiracy is labeled, and the proposed connection to coherence is a research question.**
 26. [The Zeta Number That Changed Sign](articles/29-the-zeta-number-that-changed-sign-2026-12-18.md) — A reproducibility mystery in a black-hole quantum calculation. **The discrepancy is preliminary; attribution and physical implications remain unresolved.**
 1. [The Buzzard Threshold: On the Numerical Superiority of Idiots](articles/01-buzzard-threshold.md)
 2. [The Residual Republic: A Constitution for Error-Correcting Scoundrels](articles/02-residual-republic.md)
